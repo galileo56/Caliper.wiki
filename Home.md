@@ -10,3 +10,6 @@ Other things to be done:
 
 * Comment the code thoroughly. Use some sort of doxygen.
 * Prune old routines in which scales are set from the moment the object is created.
+
+The new code seems to be much faster than the old one, at least in the peak. Suspect this is caused by 3F2 implementation for small Q*tau, which uses a direct summation rather than the 2F1 integration.
+ 
